@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package ru.mihadge.diversity_of_flowers_neo;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
