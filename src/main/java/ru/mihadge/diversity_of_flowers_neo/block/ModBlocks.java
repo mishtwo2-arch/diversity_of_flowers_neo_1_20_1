@@ -16,6 +16,7 @@ import net.minecraftforge.registries.RegistryObject;
 import ru.mihadge.diversity_of_flowers_neo.DiversityOfFlowersNeo;
 import ru.mihadge.diversity_of_flowers_neo.item.ModItems;
 
+import java.util.List;
 import java.util.function.Supplier;
 
 
@@ -25,13 +26,16 @@ public class ModBlocks {
             DeferredRegister.create(ForgeRegistries.BLOCKS, DiversityOfFlowersNeo.MODID);
 
 
+    private static Block createSimpleFlower() {
+        return new FlowerBlock(
+                MobEffects.NIGHT_VISION,
+                0,
+                BlockBehaviour.Properties.copy(Blocks.DANDELION)
+        );
+    }
+
     public static final RegistryObject<Block> TEST =
-            registerBlock("test",
-                    () -> new FlowerBlock(
-                            MobEffects.NIGHT_VISION,
-                            8,
-                            BlockBehaviour.Properties.copy(Blocks.DANDELION)
-                    ));
+            registerBlock("test", ModBlocks::createSimpleFlower);
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(
