@@ -398,6 +398,16 @@ public class ModBlocks {
                             BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
                     ));
 
+    public static final RegistryObject<Block> BLACK_TULIP =
+            registerBlock("black_tulip", ModBlocks::createSimpleFlower);
+
+    public static final RegistryObject<Block> POTTED_BLACK_TULIP =
+            BLOCKS.register("potted_black_tulip",
+                    () -> new FlowerPotBlock(
+                            BLACK_TULIP.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(
             String name,

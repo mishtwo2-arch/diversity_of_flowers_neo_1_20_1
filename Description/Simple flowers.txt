@@ -24,6 +24,7 @@ orange_poppy
 pink_poppy
 yellow_poppy
 blue_tulip
+black_tulip
 purple_tulip
 yellow_tulip
 almius

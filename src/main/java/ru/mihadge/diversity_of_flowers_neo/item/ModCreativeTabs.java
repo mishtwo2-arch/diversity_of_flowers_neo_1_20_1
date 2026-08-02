@@ -53,6 +53,7 @@ public class ModCreativeTabs {
                                 output.accept(ModBlocks.PINK_POPPY.get());
                                 output.accept(ModBlocks.YELLOW_POPPY.get());
                                 output.accept(ModBlocks.BLUE_TULIP.get());
+                                output.accept(ModBlocks.BLACK_TULIP.get());
                                 output.accept(ModBlocks.PURPLE_TULIP.get());
                                 output.accept(ModBlocks.YELLOW_TULIP.get());
                                 output.accept(ModBlocks.ALMIUS.get());
