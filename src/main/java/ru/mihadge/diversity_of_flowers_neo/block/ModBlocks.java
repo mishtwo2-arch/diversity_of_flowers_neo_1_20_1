@@ -6,6 +6,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.FlowerBlock;
+import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -36,6 +37,13 @@ public class ModBlocks {
 
     public static final RegistryObject<Block> TEST =
             registerBlock("test", ModBlocks::createSimpleFlower);
+
+    public static final RegistryObject<Block> POTTED_TEST =
+            BLOCKS.register("potted_test",
+                    () -> new FlowerPotBlock(
+                            TEST.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(

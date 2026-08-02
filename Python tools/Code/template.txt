@@ -1,3 +1,10 @@
 public static final RegistryObject<Block> {NAME_UPPER} =
         registerBlock("{NAME}", ModBlocks::createSimpleFlower);
 
+public static final RegistryObject<Block> POTTED_{NAME_UPPER} =
+        BLOCKS.register("potted_{NAME}",
+                () -> new FlowerPotBlock(
+                        {NAME_UPPER}.get(),
+                        BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                ));
+
