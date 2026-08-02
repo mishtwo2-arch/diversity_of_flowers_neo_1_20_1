@@ -28,6 +28,8 @@ import org.slf4j.Logger;
 import ru.mihadge.diversity_of_flowers_neo.block.ModBlocks;
 import ru.mihadge.diversity_of_flowers_neo.item.ModItems;
 
+import static ru.mihadge.diversity_of_flowers_neo.item.ModCreativeTabs.CREATIVE_TABS;
+
 @Mod(DiversityOfFlowersNeo.MODID)
 public class DiversityOfFlowersNeo {
 
@@ -75,6 +77,7 @@ public class DiversityOfFlowersNeo {
 
         ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
+        CREATIVE_TABS.register(modEventBus);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {

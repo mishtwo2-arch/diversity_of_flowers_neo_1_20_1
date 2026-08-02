@@ -1,7 +1,7 @@
 with open("list.txt", "r", encoding="utf-8") as file:
     flowers = file.read().splitlines()
 
-with open("template.txt", "r", encoding="utf-8") as file:
+with open("template_2.txt", "r", encoding="utf-8") as file:
     template = file.read()
 
 result = ""
@@ -12,7 +12,7 @@ for flower in flowers:
 
     result += code + "\n"
 
-with open("result.txt", "w", encoding="utf-8") as file:
+with open("result_2.txt", "w", encoding="utf-8") as file:
     file.write(result)
 
 print("Готово!")
