@@ -1,0 +1,2 @@
+            event.accept(ModBlocks.TEST.get());
+            event.accept(ModBlocks.TEST_2.get());

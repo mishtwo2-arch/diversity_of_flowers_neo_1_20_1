@@ -1,0 +1,1 @@
+            event.accept(ModBlocks.{NAME_UPPER}.get());
