@@ -61,6 +61,22 @@ public class ModCreativeTabs {
                                 output.accept(ModBlocks.MOUNTAIN_CORNFLOWER.get());
                                 output.accept(ModBlocks.WATER_KERALIY.get());
 
+                                output.accept(ModBlocks.AZURE_SAGE.get());
+                                output.accept(ModBlocks.GOLDEN_SAGE.get());
+                                output.accept(ModBlocks.SCARLET_SAGE.get());
+                                output.accept(ModBlocks.VIOLET_SAGE.get());
+                                output.accept(ModBlocks.PINK_PEONY.get());
+                                output.accept(ModBlocks.RED_PEONY.get());
+                                output.accept(ModBlocks.WHITE_PEONY.get());
+                                output.accept(ModBlocks.MAGENTA_ROSE_BUSH.get());
+                                output.accept(ModBlocks.ORANGE_ROSE_BUSH.get());
+                                output.accept(ModBlocks.PINK_ROSE_BUSH.get());
+                                output.accept(ModBlocks.PURPLE_ROSE_BUSH.get());
+                                output.accept(ModBlocks.SCARLET_ROSE.get());
+                                output.accept(ModBlocks.WHITE_ROSE_BUSH.get());
+                                output.accept(ModBlocks.YELLOW_ROSE_BUSH.get());
+                                output.accept(ModBlocks.VEGNET.get());
+
 
                             })
                             .build()

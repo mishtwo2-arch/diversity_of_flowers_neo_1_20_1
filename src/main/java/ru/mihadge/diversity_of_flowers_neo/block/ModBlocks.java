@@ -3,10 +3,7 @@ package ru.mihadge.diversity_of_flowers_neo.block;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.FlowerBlock;
-import net.minecraft.world.level.block.FlowerPotBlock;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -32,6 +29,12 @@ public class ModBlocks {
                 MobEffects.NIGHT_VISION,
                 0,
                 BlockBehaviour.Properties.copy(Blocks.DANDELION)
+        );
+    }
+
+    private static Block createDoubleFlower() {
+        return new DoublePlantBlock(
+                BlockBehaviour.Properties.copy(Blocks.ROSE_BUSH)
         );
     }
 
@@ -407,6 +410,70 @@ public class ModBlocks {
                             BLACK_TULIP.get(),
                             BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
                     ));
+
+
+
+    public static final RegistryObject<Block> AZURE_SAGE =
+            registerBlock("azure_sage", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> GOLDEN_SAGE =
+            registerBlock("golden_sage", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> SCARLET_SAGE =
+            registerBlock("scarlet_sage", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> VIOLET_SAGE =
+            registerBlock("violet_sage", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> PINK_PEONY =
+            registerBlock("pink_peony", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> RED_PEONY =
+            registerBlock("red_peony", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> WHITE_PEONY =
+            registerBlock("white_peony", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> MAGENTA_ROSE_BUSH =
+            registerBlock("magenta_rose_bush", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> ORANGE_ROSE_BUSH =
+            registerBlock("orange_rose_bush", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> PINK_ROSE_BUSH =
+            registerBlock("pink_rose_bush", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> PURPLE_ROSE_BUSH =
+            registerBlock("purple_rose_bush", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> SCARLET_ROSE =
+            registerBlock("scarlet_rose", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> WHITE_ROSE_BUSH =
+            registerBlock("white_rose_bush", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> YELLOW_ROSE_BUSH =
+            registerBlock("yellow_rose_bush", ModBlocks::createDoubleFlower);
+
+
+    public static final RegistryObject<Block> VEGNET =
+            registerBlock("vegnet", ModBlocks::createDoubleFlower);
+
+
+
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(

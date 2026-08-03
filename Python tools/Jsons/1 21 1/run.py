@@ -19,7 +19,21 @@ from generators.recipe import generate_recipe
 MODID = "diversity_of_flowers_neo"
 
 flowers = [
-    "test"
+    "azure_sage",
+    "golden_sage",
+    "scarlet_sage",
+    "violet_sage",
+    "pink_peony",
+    "red_peony",
+    "white_peony",
+    "magenta_rose_bush",
+    "orange_rose_bush",
+    "pink_rose_bush",
+    "purple_rose_bush",
+    "scarlet_rose",
+    "white_rose_bush",
+    "yellow_rose_bush",
+    "vegnet"
 ]
 
 DO_ITEM_MODEL = False
@@ -31,7 +45,7 @@ DO_POTTED_BLOCKSTATES = False
 
 DO_TALL_BLOCK_MODEL_TOP = False
 DO_TALL_BLOCK_MODEL_BOTTOM = False
-DO_TALL_ITEM_MODEL = False
+DO_TALL_ITEM_MODEL = True
 DO_TALL_BLOCKSTATES = False
 
 DO_LOOT_TABLE = False

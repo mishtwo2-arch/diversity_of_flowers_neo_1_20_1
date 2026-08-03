@@ -6,7 +6,10 @@ def generate_tall_item_model(name, modid):
     file_path = Path(f"../../../src/main/resources/assets/{modid}/models/item/{name}.json")
 
     data = {
-        "parent": f"{modid}:block/{name}_bottom",
+        "parent": "minecraft:item/generated",
+        "textures": {
+            "layer0": f"{modid}:block/{name}_bottom"
+        },
         "gui_light": "front"
     }
 

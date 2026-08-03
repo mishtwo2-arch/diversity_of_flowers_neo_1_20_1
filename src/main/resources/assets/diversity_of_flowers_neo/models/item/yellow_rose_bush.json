@@ -1,4 +1,7 @@
 {
-  "parent": "diversity_of_flowers_neo:block/yellow_rose_bush_bottom",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "diversity_of_flowers_neo:block/yellow_rose_bush_bottom"
+  },
   "gui_light": "front"
 }

@@ -1,0 +1,60 @@
+public static final RegistryObject<Block> AZURE_SAGE =
+        registerBlock("azure_sage", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> GOLDEN_SAGE =
+        registerBlock("golden_sage", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> SCARLET_SAGE =
+        registerBlock("scarlet_sage", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> VIOLET_SAGE =
+        registerBlock("violet_sage", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> PINK_PEONY =
+        registerBlock("pink_peony", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> RED_PEONY =
+        registerBlock("red_peony", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> WHITE_PEONY =
+        registerBlock("white_peony", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> MAGENTA_ROSE_BUSH =
+        registerBlock("magenta_rose_bush", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> ORANGE_ROSE_BUSH =
+        registerBlock("orange_rose_bush", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> PINK_ROSE_BUSH =
+        registerBlock("pink_rose_bush", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> PURPLE_ROSE_BUSH =
+        registerBlock("purple_rose_bush", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> SCARLET_ROSE =
+        registerBlock("scarlet_rose", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> WHITE_ROSE_BUSH =
+        registerBlock("white_rose_bush", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> YELLOW_ROSE_BUSH =
+        registerBlock("yellow_rose_bush", ModBlocks::createDoubleFlower);
+
+
+public static final RegistryObject<Block> VEGNET =
+        registerBlock("vegnet", ModBlocks::createDoubleFlower);
+
+
