@@ -82,6 +82,9 @@ public class ModCreativeTabs {
 
                                 output.accept(ModItems.HEART_FLOWER_ITEM.get());
 
+                                output.accept(ModBlocks.MOONFLOWER.get());
+
+                                output.accept(ModBlocks.CHRISTALIT.get());
 
                             })
                             .build()

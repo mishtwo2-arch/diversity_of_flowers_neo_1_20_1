@@ -509,6 +509,18 @@ public class ModBlocks {
     );
 
 
+    public static final RegistryObject<Block> MOONFLOWER =
+            registerBlock("moonflower",
+                    () -> new MoonFlowerBlock(
+                            BlockBehaviour.Properties.copy(Blocks.ROSE_BUSH)
+                    ));
+
+
+
+    public static final RegistryObject<Block> CHRISTALIT =
+            registerBlock("christalit", ModBlocks::createSimpleFlower);
+
+
 
 
 
