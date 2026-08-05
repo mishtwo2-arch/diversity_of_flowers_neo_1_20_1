@@ -38,6 +38,20 @@ public class ModBlocks {
         );
     }
 
+    private static Block createSnowFlower() {
+        return new ModSnowFlower(
+                () -> MobEffects.NIGHT_VISION,
+                0,
+                BlockBehaviour.Properties.copy(Blocks.DANDELION)
+        );
+    }
+
+    private static Block createSnowTallFlower() {
+        return new ModSnowTallFlower(
+                BlockBehaviour.Properties.copy(Blocks.ROSE_BUSH)
+        );
+    }
+
     public static final RegistryObject<Block> TEST =
             registerBlock("test", ModBlocks::createSimpleFlower);
 
@@ -471,6 +485,20 @@ public class ModBlocks {
 
     public static final RegistryObject<Block> VEGNET =
             registerBlock("vegnet", ModBlocks::createDoubleFlower);
+
+
+
+    public static final RegistryObject<Block> FROIDEUR =
+            registerBlock("froideur", ModBlocks::createSnowFlower);
+
+
+    public static final RegistryObject<Block> SNOW_DANDELION =
+            registerBlock("snow_dandelion", ModBlocks::createSnowFlower);
+
+
+
+    public static final RegistryObject<Block> ASHEN_SAGE =
+            registerBlock("ashen_sage", ModBlocks::createSnowTallFlower);
 
 
 

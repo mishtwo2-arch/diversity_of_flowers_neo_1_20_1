@@ -77,6 +77,10 @@ public class ModCreativeTabs {
                                 output.accept(ModBlocks.YELLOW_ROSE_BUSH.get());
                                 output.accept(ModBlocks.VEGNET.get());
 
+                                output.accept(ModBlocks.FROIDEUR.get());
+                                output.accept(ModBlocks.SNOW_DANDELION.get());
+                                output.accept(ModBlocks.ASHEN_SAGE.get());
+
 
                             })
                             .build()

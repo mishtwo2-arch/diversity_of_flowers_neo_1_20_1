@@ -19,21 +19,7 @@ from generators.recipe import generate_recipe
 MODID = "diversity_of_flowers_neo"
 
 flowers = [
-    "azure_sage",
-    "golden_sage",
-    "scarlet_sage",
-    "violet_sage",
-    "pink_peony",
-    "red_peony",
-    "white_peony",
-    "magenta_rose_bush",
-    "orange_rose_bush",
-    "pink_rose_bush",
-    "purple_rose_bush",
-    "scarlet_rose",
-    "white_rose_bush",
-    "yellow_rose_bush",
-    "vegnet"
+    "ashen_sage"
 ]
 
 DO_ITEM_MODEL = False
