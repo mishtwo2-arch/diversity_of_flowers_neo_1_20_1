@@ -501,6 +501,15 @@ public class ModBlocks {
             registerBlock("ashen_sage", ModBlocks::createSnowTallFlower);
 
 
+    public static final RegistryObject<Block> HEART_FLOWER = BLOCKS.register(
+            "heart_flower",
+            () -> new RegenerationFlowerBlock(
+                    BlockBehaviour.Properties.copy(Blocks.DANDELION)
+            )
+    );
+
+
+
 
 
 

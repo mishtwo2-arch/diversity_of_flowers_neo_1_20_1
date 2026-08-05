@@ -22,8 +22,7 @@ public class ModCreativeTabs {
             CREATIVE_TABS.register("flowers_tab", () ->
                     CreativeModeTab.builder()
                             .title(Component.literal("Diversity of Flowers"))
-                            .icon(() -> new ItemStack(Blocks.DANDELION))
-                            //.icon(() -> new ItemStack(ModBlocks.PURPLE_ANEMONE.get()))
+                            .icon(() -> new ItemStack(ModBlocks.PURPLE_ANEMONE.get()))
                             .displayItems((parameters, output) -> {
 
                                 output.accept(ModBlocks.TEST.get());
@@ -80,6 +79,8 @@ public class ModCreativeTabs {
                                 output.accept(ModBlocks.FROIDEUR.get());
                                 output.accept(ModBlocks.SNOW_DANDELION.get());
                                 output.accept(ModBlocks.ASHEN_SAGE.get());
+
+                                output.accept(ModItems.HEART_FLOWER_ITEM.get());
 
 
                             })
