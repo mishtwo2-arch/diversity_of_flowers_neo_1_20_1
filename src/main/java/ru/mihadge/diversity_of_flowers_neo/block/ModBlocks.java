@@ -14,7 +14,6 @@ import net.minecraftforge.registries.RegistryObject;
 import ru.mihadge.diversity_of_flowers_neo.DiversityOfFlowersNeo;
 import ru.mihadge.diversity_of_flowers_neo.item.ModItems;
 
-import java.util.List;
 import java.util.function.Supplier;
 
 
@@ -43,6 +42,16 @@ public class ModBlocks {
                 () -> MobEffects.NIGHT_VISION,
                 0,
                 BlockBehaviour.Properties.copy(Blocks.DANDELION)
+        );
+    }
+
+
+    private static Block createEndFlower() {
+        return new ModEndFlower(
+                () -> MobEffects.NIGHT_VISION,
+                0,
+                BlockBehaviour.Properties.copy(Blocks.DANDELION)
+                        .lightLevel(state -> 15)
         );
     }
 
@@ -520,6 +529,40 @@ public class ModBlocks {
     public static final RegistryObject<Block> CHRISTALIT =
             registerBlock("christalit", ModBlocks::createSimpleFlower);
 
+
+
+
+    public static final RegistryObject<Block> ABYSS =
+            registerBlock("abyss", ModBlocks::createEndFlower);
+
+    public static final RegistryObject<Block> POTTED_ABYSS =
+            BLOCKS.register("potted_abyss",
+                    () -> new FlowerPotBlock(
+                            ABYSS.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
+
+
+    public static final RegistryObject<Block> ABYSS_S_SPROUT =
+            registerBlock("abyss_s_sprout", ModBlocks::createEndFlower);
+
+    public static final RegistryObject<Block> POTTED_ABYSS_S_SPROUT =
+            BLOCKS.register("potted_abyss_s_sprout",
+                    () -> new FlowerPotBlock(
+                            ABYSS_S_SPROUT.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
+
+
+    public static final RegistryObject<Block> ECLIPSE =
+            registerBlock("eclipse", ModBlocks::createEndFlower);
+
+    public static final RegistryObject<Block> POTTED_ECLIPSE =
+            BLOCKS.register("potted_eclipse",
+                    () -> new FlowerPotBlock(
+                            ECLIPSE.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
 
 
 

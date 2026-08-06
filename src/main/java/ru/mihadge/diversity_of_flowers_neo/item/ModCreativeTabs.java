@@ -25,7 +25,7 @@ public class ModCreativeTabs {
                             .icon(() -> new ItemStack(ModBlocks.PURPLE_ANEMONE.get()))
                             .displayItems((parameters, output) -> {
 
-                                output.accept(ModBlocks.TEST.get());
+                                //output.accept(ModBlocks.TEST.get());
                                 output.accept(ModBlocks.BLUE_ALLIUM.get());
                                 output.accept(ModBlocks.WHITE_ALLIUM.get());
                                 output.accept(ModBlocks.NIGHT_ANEMONE.get());
