@@ -18,7 +18,7 @@ public class ModEndCreativeTabs {
 
 
     public static final RegistryObject<CreativeModeTab> FLOWERS_TAB =
-            CREATIVE_TABS_END.register("flowers_tab", () ->
+            CREATIVE_TABS_END.register("flowers_tab_end", () ->
                     CreativeModeTab.builder()
                             .title(Component.literal("Diversity of Flowers End"))
                             .icon(() -> new ItemStack(ModBlocks.ABYSS.get()))

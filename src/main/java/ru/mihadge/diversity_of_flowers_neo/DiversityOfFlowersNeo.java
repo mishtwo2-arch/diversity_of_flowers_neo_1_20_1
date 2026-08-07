@@ -82,8 +82,8 @@ public class DiversityOfFlowersNeo {
         ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
         ModFeatures.register(modEventBus);
-        CREATIVE_TABS.register(modEventBus);
         CREATIVE_TABS_END.register(modEventBus);
+        CREATIVE_TABS.register(modEventBus);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
