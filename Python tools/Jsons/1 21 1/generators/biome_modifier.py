@@ -2,10 +2,10 @@ import json
 from pathlib import Path
 
 def generate_biome_modifier(name, modid):
-    file_path = Path(f"../../../src/main/resources/data/{modid}/neoforge/biome_modifier/{name}.json")
+    file_path = Path(f"../../../src/main/resources/data/{modid}/forge/biome_modifier/{name}.json")
 
     data = {
-        "type": "neoforge:add_features",
+        "type": "forge:add_features",
         "biomes": [
             "minecraft:plains"
         ],
