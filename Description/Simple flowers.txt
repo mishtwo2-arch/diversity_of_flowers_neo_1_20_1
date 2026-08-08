@@ -31,3 +31,7 @@ almius
 daurin
 mountain_cornflower
 water_keraliy
+
+aster_daisy
+gloriosa_daisy
+white_poppy

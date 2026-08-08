@@ -1,32 +1,32 @@
-public static final RegistryObject<Block> ABYSS =
-        registerBlock("abyss", ModBlocks::createSimpleFlower);
+public static final RegistryObject<Block> ASTER_DAISY =
+        registerBlock("aster_daisy", ModBlocks::createSimpleFlower);
 
-public static final RegistryObject<Block> POTTED_ABYSS =
-        BLOCKS.register("potted_abyss",
+public static final RegistryObject<Block> POTTED_ASTER_DAISY =
+        BLOCKS.register("potted_aster_daisy",
                 () -> new FlowerPotBlock(
-                        ABYSS.get(),
+                        ASTER_DAISY.get(),
                         BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
                 ));
 
 
-public static final RegistryObject<Block> ABYSS_S_SPROUT =
-        registerBlock("abyss_s_sprout", ModBlocks::createSimpleFlower);
+public static final RegistryObject<Block> GLORIOSA_DAISY =
+        registerBlock("gloriosa_daisy", ModBlocks::createSimpleFlower);
 
-public static final RegistryObject<Block> POTTED_ABYSS_S_SPROUT =
-        BLOCKS.register("potted_abyss_s_sprout",
+public static final RegistryObject<Block> POTTED_GLORIOSA_DAISY =
+        BLOCKS.register("potted_gloriosa_daisy",
                 () -> new FlowerPotBlock(
-                        ABYSS_S_SPROUT.get(),
+                        GLORIOSA_DAISY.get(),
                         BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
                 ));
 
 
-public static final RegistryObject<Block> ECLIPSE =
-        registerBlock("eclipse", ModBlocks::createSimpleFlower);
+public static final RegistryObject<Block> WHITE_POPPY =
+        registerBlock("white_poppy", ModBlocks::createSimpleFlower);
 
-public static final RegistryObject<Block> POTTED_ECLIPSE =
-        BLOCKS.register("potted_eclipse",
+public static final RegistryObject<Block> POTTED_WHITE_POPPY =
+        BLOCKS.register("potted_white_poppy",
                 () -> new FlowerPotBlock(
-                        ECLIPSE.get(),
+                        WHITE_POPPY.get(),
                         BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
                 ));
 

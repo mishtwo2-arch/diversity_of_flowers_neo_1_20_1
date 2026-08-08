@@ -26,6 +26,8 @@ public class ModCreativeTabs {
                             .displayItems((parameters, output) -> {
 
                                 //output.accept(ModBlocks.TEST.get());
+                                output.accept(ModBlocks.ASTER_DAISY.get());
+                                output.accept(ModBlocks.GLORIOSA_DAISY.get());
                                 output.accept(ModBlocks.BLUE_ALLIUM.get());
                                 output.accept(ModBlocks.WHITE_ALLIUM.get());
                                 output.accept(ModBlocks.NIGHT_ANEMONE.get());
@@ -51,6 +53,7 @@ public class ModCreativeTabs {
                                 output.accept(ModBlocks.ORANGE_POPPY.get());
                                 output.accept(ModBlocks.PINK_POPPY.get());
                                 output.accept(ModBlocks.YELLOW_POPPY.get());
+                                output.accept(ModBlocks.WHITE_POPPY.get());
                                 output.accept(ModBlocks.BLUE_TULIP.get());
                                 output.accept(ModBlocks.BLACK_TULIP.get());
                                 output.accept(ModBlocks.PURPLE_TULIP.get());
@@ -85,6 +88,7 @@ public class ModCreativeTabs {
                                 output.accept(ModBlocks.MOONFLOWER.get());
 
                                 output.accept(ModBlocks.CHRISTALIT.get());
+
 
                             })
                             .build()

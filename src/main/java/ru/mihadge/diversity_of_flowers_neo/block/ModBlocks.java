@@ -566,6 +566,40 @@ public class ModBlocks {
 
 
 
+    public static final RegistryObject<Block> ASTER_DAISY =
+            registerBlock("aster_daisy", ModBlocks::createSimpleFlower);
+
+    public static final RegistryObject<Block> POTTED_ASTER_DAISY =
+            BLOCKS.register("potted_aster_daisy",
+                    () -> new FlowerPotBlock(
+                            ASTER_DAISY.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
+
+
+    public static final RegistryObject<Block> GLORIOSA_DAISY =
+            registerBlock("gloriosa_daisy", ModBlocks::createSimpleFlower);
+
+    public static final RegistryObject<Block> POTTED_GLORIOSA_DAISY =
+            BLOCKS.register("potted_gloriosa_daisy",
+                    () -> new FlowerPotBlock(
+                            GLORIOSA_DAISY.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
+
+
+    public static final RegistryObject<Block> WHITE_POPPY =
+            registerBlock("white_poppy", ModBlocks::createSimpleFlower);
+
+    public static final RegistryObject<Block> POTTED_WHITE_POPPY =
+            BLOCKS.register("potted_white_poppy",
+                    () -> new FlowerPotBlock(
+                            WHITE_POPPY.get(),
+                            BlockBehaviour.Properties.copy(Blocks.FLOWER_POT)
+                    ));
+
+
+
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(
