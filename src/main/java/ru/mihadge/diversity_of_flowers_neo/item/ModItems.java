@@ -4,6 +4,7 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import ru.mihadge.diversity_of_flowers_neo.DiversityOfFlowersNeo;
+import ru.mihadge.diversity_of_flowers_neo.Util.IsFoil;
 import ru.mihadge.diversity_of_flowers_neo.block.ModBlocks;
 
 import net.minecraft.world.item.BlockItem;
@@ -37,8 +38,11 @@ public class ModItems {
                                                     ), 1.0F)
                                                     .alwaysEat()
                                                     .build()
-                                    )
-                    ));
+                                    )));
+
+    public static final RegistryObject<Item> MOON_STAR =
+            ITEMS.register("moon_star",
+                    () -> new IsFoil(new Item.Properties()));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

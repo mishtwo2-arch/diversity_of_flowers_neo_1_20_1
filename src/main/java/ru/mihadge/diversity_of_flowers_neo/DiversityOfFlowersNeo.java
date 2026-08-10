@@ -31,6 +31,7 @@ import ru.mihadge.diversity_of_flowers_neo.worldgen.ModFeatures;
 
 import static ru.mihadge.diversity_of_flowers_neo.item.ModCreativeTabs.CREATIVE_TABS;
 import static ru.mihadge.diversity_of_flowers_neo.item.ModEndCreativeTabs.CREATIVE_TABS_END;
+import static ru.mihadge.diversity_of_flowers_neo.item.ModItemCreativeTabs.CREATIVE_ITEM_MODE_TABS;
 
 @Mod(DiversityOfFlowersNeo.MODID)
 public class DiversityOfFlowersNeo {
@@ -84,6 +85,7 @@ public class DiversityOfFlowersNeo {
         ModFeatures.register(modEventBus);
         CREATIVE_TABS_END.register(modEventBus);
         CREATIVE_TABS.register(modEventBus);
+        CREATIVE_ITEM_MODE_TABS.register(modEventBus);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {

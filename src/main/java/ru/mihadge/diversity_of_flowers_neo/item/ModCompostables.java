@@ -28,7 +28,7 @@ public class ModCompostables {
             ComposterBlock.COMPOSTABLES.put(ModBlocks.HEART_FLOWER.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModBlocks.MAGENTA_ROSE_BUSH.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModBlocks.MOONFLOWER.get(), 0.65F);
-            ComposterBlock.COMPOSTABLES.put(ModBlocks.MOON_STAR.get(), 0.65F);
+            //ComposterBlock.COMPOSTABLES.put(ModBlocks.MOON_STAR.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModBlocks.NIGHT_ANEMONE.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModBlocks.ORANGE_POPPY.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModBlocks.ORANGE_ROSE_BUSH.get(), 0.65F);
