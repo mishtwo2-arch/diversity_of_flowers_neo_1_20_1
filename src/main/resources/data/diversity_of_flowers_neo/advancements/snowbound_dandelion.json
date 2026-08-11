@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:snow_dandelion"
+      "item": "diversity_of_flowers_neo:snow_dandelion"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.snowbound_dandelion.title"

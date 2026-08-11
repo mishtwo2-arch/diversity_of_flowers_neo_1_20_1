@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:moonflower"
+      "item": "diversity_of_flowers_neo:moonflower"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.great_rarity.title"

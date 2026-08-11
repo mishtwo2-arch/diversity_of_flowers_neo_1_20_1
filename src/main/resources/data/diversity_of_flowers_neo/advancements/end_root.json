@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:eclipse"
+      "item": "diversity_of_flowers_neo:eclipse"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.end_root.title"

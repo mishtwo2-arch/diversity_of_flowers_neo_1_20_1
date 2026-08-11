@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:abyss"
+      "item": "diversity_of_flowers_neo:abyss"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.new_flora.title"

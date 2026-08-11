@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:blue_fagusa"
+      "item": "diversity_of_flowers_neo:blue_fagusa"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.master_florist.title"

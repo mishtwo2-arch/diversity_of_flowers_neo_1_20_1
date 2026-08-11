@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:purple_tulip"
+      "item": "diversity_of_flowers_neo:purple_tulip"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.first_step.title"

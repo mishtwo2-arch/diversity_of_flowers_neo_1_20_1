@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:heart_flower"
+      "item": "diversity_of_flowers_neo:heart_flower"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.heartthrob.title"

@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:almius"
+      "item": "diversity_of_flowers_neo:almius"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.windswept_curiosity.title"

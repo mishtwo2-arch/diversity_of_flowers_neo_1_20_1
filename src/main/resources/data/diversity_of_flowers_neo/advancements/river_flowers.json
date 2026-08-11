@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:turquoise_anemone"
+      "item": "diversity_of_flowers_neo:turquoise_anemone"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.river_flowers.title"

@@ -3,7 +3,7 @@
 
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:blue_allium"
+      "item": "diversity_of_flowers_neo:blue_allium"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.almost_there.title"

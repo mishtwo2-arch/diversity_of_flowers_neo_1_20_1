@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "diversity_of_flowers_neo:purple_anemone"
+      "item": "diversity_of_flowers_neo:purple_anemone"
     },
     "title": {
       "translate": "advancements.diversity_of_flowers_neo.root.title"
