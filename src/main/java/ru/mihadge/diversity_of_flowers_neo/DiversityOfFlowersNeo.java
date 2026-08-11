@@ -28,7 +28,9 @@ import org.slf4j.Logger;
 import ru.mihadge.diversity_of_flowers_neo.block.ModBlocks;
 import ru.mihadge.diversity_of_flowers_neo.item.ModItems;
 import ru.mihadge.diversity_of_flowers_neo.worldgen.ModFeatures;
+import ru.mihadge.diversity_of_flowers_neo.item.ModCompostables;
 
+import static jdk.jfr.FlightRecorder.addListener;
 import static ru.mihadge.diversity_of_flowers_neo.item.ModCreativeTabs.CREATIVE_TABS;
 import static ru.mihadge.diversity_of_flowers_neo.item.ModEndCreativeTabs.CREATIVE_TABS_END;
 import static ru.mihadge.diversity_of_flowers_neo.item.ModItemCreativeTabs.CREATIVE_ITEM_MODE_TABS;
@@ -86,6 +88,8 @@ public class DiversityOfFlowersNeo {
         CREATIVE_TABS_END.register(modEventBus);
         CREATIVE_TABS.register(modEventBus);
         CREATIVE_ITEM_MODE_TABS.register(modEventBus);
+
+        modEventBus.addListener(ModCompostables::register);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
