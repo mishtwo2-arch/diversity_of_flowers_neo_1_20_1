@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "cross": "diversity_of_flowers_neo:block/abyss_s_sprout",
+    "plant": "diversity_of_flowers_neo:block/abyss_s_sprout"
+  },
+  "render_type": "cutout"
+}
